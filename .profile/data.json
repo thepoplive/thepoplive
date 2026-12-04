@@ -1,5 +1,5 @@
 {
- "key": "3e6d0f8a",
+ "key": "b0135a28",
  "stars": 0,
  "contributions": 131,
  "repos": 28,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 6
  },
  "pins": [],
